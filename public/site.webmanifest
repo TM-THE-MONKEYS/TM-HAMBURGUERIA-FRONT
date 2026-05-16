@@ -1,0 +1,27 @@
+{
+  "name": "The Monkeys Burger",
+  "short_name": "Monkeys Burger",
+  "description": "Hambúrguer artesanal e street food premium em São Paulo.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#fbbf24",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/graphics/tmb-favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/graphics/tmb-mark.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["food", "restaurant"],
+  "lang": "pt-BR",
+  "dir": "ltr"
+}

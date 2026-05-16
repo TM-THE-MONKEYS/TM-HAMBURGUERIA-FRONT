@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://themonkeysburger.com.br/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://themonkeysburger.com.br/graphics/tasty burger.svg</image:loc>
+      <image:caption>The Monkeys Burger — hambúrgueres artesanais</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://themonkeysburger.com.br/graphics/tmb-logo-horizontal.svg</image:loc>
+      <image:caption>Logotipo The Monkeys Burger</image:caption>
+      <image:title>The Monkeys Burger</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://themonkeysburger.com.br/termos</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://themonkeysburger.com.br/privacidade</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://themonkeysburger.com.br/institucional</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

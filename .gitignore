@@ -1,0 +1,13 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Variáveis de ambiente (segredos / máquina local)
+.env
+.env.local
+.env.*.local
+data/home-featured.json
+Menu/
+Veggi Burgers/
+siterefs/

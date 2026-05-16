@@ -1,0 +1,5 @@
+# robots.txt — The Monkeys Burger
+User-agent: *
+Allow: /
+
+Sitemap: https://themonkeysburger.com.br/sitemap.xml
